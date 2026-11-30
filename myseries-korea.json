@@ -148,11 +148,11 @@
   },   
   {
     "title": " Love In Disguise รักต้องสงสัย (2026)   พากย์ไทย",
-    "updated": "2026-11-21",
+    "updated": "2026-11-30",
     "groups": [ "series-update","series-korea"],
     "language": "พากย์ไทย",
     "poster": "https://goseries4k.com/wp-content/uploads/2026/10/99-3-foxywebp.webp",
-    "latest_ep":10,
+    "latest_ep":12,
     "total_ep": 12,
     "episodes": [
       { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/823dc5916d874861af3f6e28/823dc5916d874861af3f6e28438.m3u8"}]},
@@ -164,7 +164,9 @@
       { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/6d2c85b5d6a8ded92f8f2ce9/6d2c85b5d6a8ded92f8f2ce9438.m3u8"}]},
       { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e954e49e415473d0f33cf630/e954e49e415473d0f33cf630438.m3u8"}]},
       { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/fca8d9b6462eb11e50ff380f/fca8d9b6462eb11e50ff380f438.m3u8"}]},
-      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/30da5d8436b5cefb4641df02/30da5d8436b5cefb4641df02438.m3u8"}]}
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/30da5d8436b5cefb4641df02/30da5d8436b5cefb4641df02438.m3u8"}]},
+      { "title": "EP11", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/fe138359f04ca7387d89292f/fe138359f04ca7387d89292f438.m3u8"}]},
+      { "title": "EP12", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/190df96c8d5bcfe19a355b8f/190df96c8d5bcfe19a355b8f438.m3u8"}]}
 
     
     ]
@@ -206,8 +208,10 @@
       { "title": "EP26", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/9c289254fb6b629ce94bad28/9c289254fb6b629ce94bad28438.m3u8"}]},
       { "title": "EP27", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/5463109a039fb99ae20a9de5/5463109a039fb99ae20a9de5438.m3u8"}]},
       { "title": "EP28", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ac02eb49f3e38da1428d301e/ac02eb49f3e38da1428d301e438.m3u8"}]},
-      { "title": "EP29", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/bd44dbefd9cc5095bb776e19/bd44dbefd9cc5095bb776e19438.m3u8"}]}
-      
+      { "title": "EP29", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/bd44dbefd9cc5095bb776e19/bd44dbefd9cc5095bb776e19438.m3u8"}]},
+      { "title": "EP30", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/750813cdfa04aebdb664d229/750813cdfa04aebdb664d229438.m3u8"}]},
+      { "title": "EP31", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/c299ea5408645bc09e86fc5f/c299ea5408645bc09e86fc5f438.m3u8"}]}
+       
     ]
   },
     {
