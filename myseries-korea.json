@@ -1,5 +1,29 @@
 [
-
+  {
+    "title": "The Devil&#039;s Plan Season 3 (2026)  ",
+    "updated": "2026-12-1",
+    "groups": [ "series-update","series-korea"],
+    "language": "พากย์ไทย",
+    "poster": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Devils-Plan-Season-3-2026.jpg",
+    "latest_ep":14,
+    "total_ep": 14,
+    "episodes": [
+      { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/996be5f18333d72c0c400295/996be5f18333d72c0c400295438.m3u8"}]},
+      { "title": "EP2", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/8d85c9121e73b6c7865fd7b6/8d85c9121e73b6c7865fd7b6438.m3u8"}]},
+      { "title": "EP3", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e1dad2b38296b973343c8fa8/e1dad2b38296b973343c8fa8438.m3u8"}]},
+      { "title": "EP4", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/93cc545e6257e3d8781bd1fb/93cc545e6257e3d8781bd1fb438.m3u8"}]},
+      { "title": "EP5", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/61b260cb7f05c864586b19f8/61b260cb7f05c864586b19f8438.m3u8"}]},
+      { "title": "EP6", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/725262d41e41b9e84c2833f9/725262d41e41b9e84c2833f9438.m3u8"}]},
+      { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/19abbc54c7aaf50ad73bb732/19abbc54c7aaf50ad73bb732438.m3u8"}]},
+      { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/d8cd6b08835ead5280ff8464/d8cd6b08835ead5280ff8464438.m3u8"}]},
+      { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/a02daf41baf743c6bbfa1d35/a02daf41baf743c6bbfa1d35438.m3u8"}]},
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/78dc167d3da690e8f2574ccf/78dc167d3da690e8f2574ccf438.m3u8"}]},
+      { "title": "EP11", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ae89b1d8c64d1788bd646715/ae89b1d8c64d1788bd646715438.m3u8"}]},
+      { "title": "EP12", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e74481afc0850b18ba57718f/e74481afc0850b18ba57718f438.m3u8"}]},
+      { "title": "EP13", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/1825618c23539be1598d920f/1825618c23539be1598d920f438.m3u8"}]},
+      { "title": "EP14", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/15efb85fbfe0514bde06d5cc/15efb85fbfe0514bde06d5cc438.m3u8"}]}
+    ]
+  },
   {
     "title": "The Remarried Empress (2026) การแต่งงานครั้งใหม่ของจักรพรรดินี ",
     "updated": "2026-12-1",
