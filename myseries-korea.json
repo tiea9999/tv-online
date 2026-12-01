@@ -1,4 +1,26 @@
 [
+
+  {
+    "title": "The Remarried Empress (2026) การแต่งงานครั้งใหม่ของจักรพรรดินี ",
+    "updated": "2026-12-1",
+    "groups": [ "series-update","series-korea"],
+    "language": "พากย์ไทย",
+    "poster": "https://www.123-hdc.com/wp-content/uploads/2026/11/The-Remarried-Empress-2026-การแต่งงานครั้งใหม่ของจักรพรรดินี.jpg",
+    "latest_ep":10,
+    "total_ep": 10,
+    "episodes": [
+      { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ba6ff99ce9978a9d4685edb3/ba6ff99ce9978a9d4685edb3438.m3u8"}]},
+      { "title": "EP2", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/bba92c73af4d7ebb4d90d2b4/bba92c73af4d7ebb4d90d2b4438.m3u8"}]},
+      { "title": "EP3", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/49e663f015a129156c212ba3/49e663f015a129156c212ba3438.m3u8"}]},
+      { "title": "EP4", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/2d4ee7588b1d0144ef193832/2d4ee7588b1d0144ef193832438.m3u8"}]},
+      { "title": "EP5", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ef366a588ec0c693721cba99/ef366a588ec0c693721cba99438.m3u8"}]},
+      { "title": "EP6", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e771b9d694d5bfaad8fb1d76/e771b9d694d5bfaad8fb1d76438.m3u8"}]},
+      { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/6114eeab7953bc3ab6eb8503/6114eeab7953bc3ab6eb8503438.m3u8"}]},
+      { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/37b64a3f0a241212bc982a86/37b64a3f0a241212bc982a86438.m3u8"}]},
+      { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/newplaylist/8629aec2c8af6aff9928fcf1/8629aec2c8af6aff9928fcf1.m3u8"}]},
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/9bfe3eba0d48a39ee49f0704/9bfe3eba0d48a39ee49f0704438.m3u8"}]}
+    ]
+  },  
   {
     "title": "100 Days of Deception (2026) 100 วันปฏิบัติการลวง",
     "updated": "2026-12-1",
