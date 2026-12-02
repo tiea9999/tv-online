@@ -1,4 +1,44 @@
 [
+
+
+
+  {
+    "title": "Taming the Husband (2026) ปราบพยศคุณชายเสเพล",
+    "updated": "2026-12-2",
+    "groups": ["series-update","series-china"],
+    "language": "ซับไทย",
+    "poster": "https://www.123-hdc.com/wp-content/uploads/2026/11/Taming-the-Husband-2026-ปราบพยศคุณชายเสเพล.jpg",
+    "latest_ep":26,
+    "total_ep": 26,
+    "episodes": [
+      { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/9b31372e065cd669bd493c1d/9b31372e065cd669bd493c1d438.m3u8"}]},
+      { "title": "EP2", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/23d5f25b2b3e882680166451/23d5f25b2b3e882680166451438.m3u8"}]},
+      { "title": "EP3", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/7b0dd45907465ce4fea3527d/7b0dd45907465ce4fea3527d438.m3u8"}]},
+      { "title": "EP4", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/65eb9130a88e329570052e54/65eb9130a88e329570052e54438.m3u8"}]},
+      { "title": "EP5", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/19e2d935c86cbf7181559c04/19e2d935c86cbf7181559c04438.m3u8"}]},
+      { "title": "EP6", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/aeb72f34ad15e51a034e1ea7/aeb72f34ad15e51a034e1ea7438.m3u8"}]},
+      { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e3e350ff7ecebb928e081bdb/e3e350ff7ecebb928e081bdb438.m3u8"}]},
+      { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4c9271222af46baf65cc5db6/4c9271222af46baf65cc5db6438.m3u8"}]},
+      { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/756997f4e13cd7e37293e779/756997f4e13cd7e37293e779438.m3u8"}]},
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4fb1b8993ab365748c5de33f/4fb1b8993ab365748c5de33f438.m3u8"}]},
+      { "title": "EP11", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e65137a0e90d2e05f931cafc/e65137a0e90d2e05f931cafc438.m3u8"}]},
+      { "title": "EP12", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/d170717a465f7d0f3aab2a1d/d170717a465f7d0f3aab2a1d438.m3u8"}]},
+      { "title": "EP13", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/3e4084118754ce6906a59770/3e4084118754ce6906a59770438.m3u8"}]},
+      { "title": "EP14", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/cd9f8dfacd157bb8ad204cd8/cd9f8dfacd157bb8ad204cd8438.m3u8"}]},
+      { "title": "EP15", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/2669f42b2b27869ac59bb67b/2669f42b2b27869ac59bb67b438.m3u8"}]},
+      { "title": "EP16", "servers": [{ "name": "Main", "url": "https://series-cdn.team-indy.net:8443/vod/0nSGBqFj8f/video.mp4/chunk.m3u8?nimblesessionid=6629290"}]},
+      { "title": "EP17", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/47eb5e3bbb9aad53c35e931d/47eb5e3bbb9aad53c35e931d438.m3u8"}]},
+      { "title": "EP18", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/eda9e29f5718426cee3d3575/eda9e29f5718426cee3d3575438.m3u8"}]},
+      { "title": "EP19", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/82c54017e9f34e24bbaec6b7/82c54017e9f34e24bbaec6b7438.m3u8"}]},
+      { "title": "EP20", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/0006aaf8dc3ba4763ba76925/0006aaf8dc3ba4763ba76925438.m3u8"}]},
+      { "title": "EP21", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/41fb7ed36e7924bd132adb3b/41fb7ed36e7924bd132adb3b438.m3u8"}]},
+      { "title": "EP22", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4b8f86f1d4e2c32a80e56a55/4b8f86f1d4e2c32a80e56a55438.m3u8"}]},
+      { "title": "EP23", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/0d5d6a4782cbffd7ddf646ea/0d5d6a4782cbffd7ddf646ea438.m3u8"}]},
+      { "title": "EP24", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/3149abc7be7a345f4b85ad47/3149abc7be7a345f4b85ad47438.m3u8"}]},
+      { "title": "EP25", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/54a9ca3c12702dcc4faf4ae6/54a9ca3c12702dcc4faf4ae6438.m3u8"}]},
+      { "title": "EP26", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/31fe2edaa7524fcade4ab1b7/31fe2edaa7524fcade4ab1b7438.m3u8"}]}
+    ]
+  },
 {
     "title": " NOT YOURS Uncut (2026) เมื่อผมไม่ใช่ ",
     "updated": "2026-11-29",
@@ -258,11 +298,11 @@
 
   {
     "title": "Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา",
-    "updated": "2026-11-29",
+    "updated": "2026-12-2",
     "groups": ["series-update","series-china"],
     "language": "พากย์ไทย",
     "poster": "https://www.123-hdc.com/wp-content/uploads/2026/10/Tigers-Sniff-the-Rose-2026-พยัคฆ์หลงกลิ่นบุปผา.jpg",
-    "latest_ep":38,
+    "latest_ep":40,
     "total_ep": 40,
     "episodes": [
       { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/62861449d12313e45296252c/62861449d12313e45296252c438.m3u8"}]},
@@ -302,8 +342,9 @@
       { "title": "EP35", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/49ade66a0bf1eb030a69d268/49ade66a0bf1eb030a69d268438.m3u8"}]},
       { "title": "EP36", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/8ee0c2f13505bd26d0f90573/8ee0c2f13505bd26d0f90573438.m3u8"}]},
       { "title": "EP37", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/5687c3943dfb5d658860dab3/5687c3943dfb5d658860dab3438.m3u8"}]},
-      { "title": "EP38", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/311187bb66c1dac3548fb8d8/311187bb66c1dac3548fb8d8438.m3u8"}]}
-
+      { "title": "EP38", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/311187bb66c1dac3548fb8d8/311187bb66c1dac3548fb8d8438.m3u8"}]},
+      { "title": "EP39", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/53919f6ca468e8f05bad04b1/53919f6ca468e8f05bad04b1438.m3u8"}]},
+      { "title": "EP4040", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/7657432b9a73d237514fa3c3/7657432b9a73d237514fa3c3438.m3u8"}]}
 
 
     ]
