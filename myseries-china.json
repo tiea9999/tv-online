@@ -1,6 +1,56 @@
 [
 
 
+  {
+    "title": "Blossom in Darkness (2026) บุปผาในห้วงฝัน ",
+    "updated": "2026-12-3",
+    "groups": ["series-update","series-china"],
+    "language": "พากย์ไทย",
+    "poster": "https://www.123-hdr.com/wp-content/uploads/2026/11/Blossom-in-Darkness-2026-บุปผาในห้วงฝัน.jpg",
+    "latest_ep":30,
+    "total_ep": 30,
+    "episodes": [
+      { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ad8a28983fb1f7e6a08c3343/ad8a28983fb1f7e6a08c3343438.m3u8"}]},
+      { "title": "EP2", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4b6156d8443206758a8ff4d5/4b6156d8443206758a8ff4d5438.m3u8"}]},
+      { "title": "EP3", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/78fedc49aa893e8d57a99268/78fedc49aa893e8d57a99268438.m3u8"}]},
+      { "title": "EP4", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/c7419b36e6d5080011ce2b8e/c7419b36e6d5080011ce2b8e438.m3u8"}]},
+      { "title": "EP5", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/a1a909631114357ed2627dcc/a1a909631114357ed2627dcc438.m3u8"}]},
+      { "title": "EP6", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/2923de8aa50fae89e810dbd9/2923de8aa50fae89e810dbd9438.m3u8"}]},
+      { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/36e623e60eadbf62d6b2b031/36e623e60eadbf62d6b2b031438.m3u8"}]},
+      { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/b6e3990424bb5be16c7dc666/b6e3990424bb5be16c7dc666438.m3u8"}]},
+      { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/77bb984513fbc54de555929c/77bb984513fbc54de555929c438.m3u8"}]},
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4d016c8768958dc239847977/4d016c8768958dc239847977438.m3u8"}]},
+      { "title": "EP11", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/c78dc9e3119b217b612a877d/c78dc9e3119b217b612a877d438.m3u8"}]},
+      { "title": "EP12", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/85d242fc51ff3891109debc6/85d242fc51ff3891109debc6438.m3u8"}]},
+      { "title": "EP13", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/6c623d9313ba04b23301481a/6c623d9313ba04b23301481a438.m3u8"}]},
+      { "title": "EP14", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/87a075e917fde016af029597/87a075e917fde016af029597438.m3u8"}]},
+      { "title": "EP15", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/3dceff578c92bae911b1534a/3dceff578c92bae911b1534a438.m3u8"}]},
+      { "title": "EP16", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/9fbc39319838b05d66dda0de/9fbc39319838b05d66dda0de438.m3u8"}]},
+      { "title": "EP17", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/132c5ef23f8e00602cb65ddc/132c5ef23f8e00602cb65ddc438.m3u8"}]},
+      { "title": "EP18", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/f0d993e34c912c685c792f19/f0d993e34c912c685c792f19438.m3u8"}]},
+      { "title": "EP19", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/547db52ae8573a53e99ca841/547db52ae8573a53e99ca841438.m3u8"}]},
+      { "title": "EP20", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/aed1cced3d493d7f6101360b/aed1cced3d493d7f6101360b438.m3u8"}]},
+      { "title": "EP21", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/319cc202c40b5b6e981d324c/319cc202c40b5b6e981d324c438.m3u8"}]},
+      { "title": "EP22", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/53ec76d51bfd40d5b1da15ec/53ec76d51bfd40d5b1da15ec438.m3u8"}]},
+      { "title": "EP23", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/96460eec85ed80c7ebac2e42/96460eec85ed80c7ebac2e42438.m3u8"}]},
+      { "title": "EP24", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/ebfe6bc1efe31a4f304d6758/ebfe6bc1efe31a4f304d6758438.m3u8"}]},
+      { "title": "EP25", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/d39e4778388ac16640b98bc4/d39e4778388ac16640b98bc4438.m3u8"}]},
+      { "title": "EP26", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/08599eaf32e21083e10fe01c/08599eaf32e21083e10fe01c438.m3u8"}]},
+      { "title": "EP27", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/fa971a7dde27abfe703dc155/fa971a7dde27abfe703dc155438.m3u8"}]},
+      { "title": "EP28", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4e0b57c695af95300bdd0a11/4e0b57c695af95300bdd0a11438.m3u8"}]},
+      { "title": "EP29", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/6e67a494e754015e543fb54e/6e67a494e754015e543fb54e438.m3u8"}]},
+      { "title": "EP30", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/newplaylist/137a228a3f9b42e52a6ed4ec/137a228a3f9b42e52a6ed4ec.m3u8"}]}
+    ]
+  },
+
+
+
+
+
+
+
+
+
 
   {
     "title": "Taming the Husband (2026) ปราบพยศคุณชายเสเพล",
