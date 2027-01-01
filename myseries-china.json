@@ -1,6 +1,40 @@
 [
 
-
+  {
+    "title": "Yunchu’s Vengeance (2026) เมฆาบัญชารัก",
+    "updated": "2027-01-1",
+    "groups": ["series-update","series-china"],
+    "language": "พากย์ไทย",
+    "poster": "https://www.123-hdr.com/wp-content/uploads/2026/12/Yunchus-Vengeance-2026-เมฆาบัญชารัก.jpg",
+    "latest_ep":24,
+    "total_ep": 24,
+    "episodes": [
+      { "title": "EP1", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/fb63678bbdd7c9f5448505b3/fb63678bbdd7c9f5448505b3438.m3u8"}]},
+      { "title": "EP2", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/753552cb8310cd0f43c96616/753552cb8310cd0f43c96616438.m3u8"}]},
+      { "title": "EP3", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/a0fac7cc41bc3c4cd4d7e802/a0fac7cc41bc3c4cd4d7e802438.m3u8"}]},
+      { "title": "EP4", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/e25bb15ebc08279fcf6a67bb/e25bb15ebc08279fcf6a67bb438.m3u8"}]},
+      { "title": "EP5", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/db31402ed44486c4a8f1124f/db31402ed44486c4a8f1124f438.m3u8"}]},
+      { "title": "EP6", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/8f120e4fd7a08b0ca82d0a09/8f120e4fd7a08b0ca82d0a09438.m3u8"}]},
+      { "title": "EP7", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/45e17dae6506a60dea24ac2c/45e17dae6506a60dea24ac2c438.m3u8"}]},
+      { "title": "EP8", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/a04937b65013622c3113564d/a04937b65013622c3113564d438.m3u8"}]},
+      { "title": "EP9", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/4ce8df95af4bfef1c06f26dd/4ce8df95af4bfef1c06f26dd438.m3u8"}]},
+      { "title": "EP10", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/0e355adc51188706ef696e71/0e355adc51188706ef696e71438.m3u8"}]},
+      { "title": "EP11", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/abe8eb3caa6eb207a508087f/abe8eb3caa6eb207a508087f438.m3u8"}]},
+      { "title": "EP12", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/1304d3256de385eb207a89bd/1304d3256de385eb207a89bd438.m3u8"}]},
+      { "title": "EP13", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/7e808a772ecff245eac02d7e/7e808a772ecff245eac02d7e438.m3u8"}]},
+      { "title": "EP14", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/0c43596248730f75304b3c60/0c43596248730f75304b3c60438.m3u8"}]},
+      { "title": "EP15", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/988e315caf6ccf7d2c6943d4/988e315caf6ccf7d2c6943d4438.m3u8"}]},
+      { "title": "EP16", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/065795f49539f731b385f6f7/065795f49539f731b385f6f7438.m3u8"}]},
+      { "title": "EP17", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/7418214be447d64378c6b9ee/7418214be447d64378c6b9ee438.m3u8"}]},
+      { "title": "EP18", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/c446961f563d5e995a367e48/c446961f563d5e995a367e48438.m3u8"}]},
+      { "title": "EP19", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/fa3af1c013ad16f78cd1f41e/fa3af1c013ad16f78cd1f41e438.m3u8"}]},
+      { "title": "EP20", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/85ac47ded41582ea2ca37d16/85ac47ded41582ea2ca37d16438.m3u8"}]},
+      { "title": "EP21", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/0ee7c28242b6c82310b9dacb/0ee7c28242b6c82310b9dacb438.m3u8"}]},
+      { "title": "EP22", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/31c0858d488cd7333290de1e/31c0858d488cd7333290de1e438.m3u8"}]},
+      { "title": "EP23", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/67c6fe1b0a2e8f432c70a1e4/67c6fe1b0a2e8f432c70a1e4438.m3u8"}]},
+      { "title": "EP24", "servers": [{ "name": "Main", "url": "https://main.24playerhd.com/m3u8/1a4bcae6519326417f055412/1a4bcae6519326417f055412438.m3u8"}]}
+    ]
+  },
   {
     "title": "Blossom in Darkness (2026) บุปผาในห้วงฝัน ",
     "updated": "2026-12-3",
@@ -195158,7 +195192,6 @@
     ]
   }
 ]
-
 
 
 
